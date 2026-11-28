@@ -6564,6 +6564,13 @@
         "original_price": 269,
         "is_sale": true,
         "discount": 50
+      },
+      "28": {
+        "date": "2026-11-28",
+        "price": 134,
+        "original_price": 269,
+        "is_sale": true,
+        "discount": 50
       }
     }
   },
@@ -8848,6 +8855,13 @@
       },
       "10": {
         "date": "2026-11-10",
+        "price": 229,
+        "original_price": 229,
+        "is_sale": false,
+        "discount": 0
+      },
+      "28": {
+        "date": "2026-11-28",
         "price": 229,
         "original_price": 229,
         "is_sale": false,

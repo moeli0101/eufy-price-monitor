@@ -11902,5 +11902,35 @@
         "discount": 0
       }
     }
+  },
+  "other_blink_outdoor_2k+_security_camera_system_white_[2_pack]": {
+    "product_name": "Blink Outdoor 2K+ Security Camera System (White) [2 Pack]",
+    "brand": "Other",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/blink-outdoor-2k-security-camera-system-white-2-pack",
+    "days": {
+      "5": {
+        "date": "2026-12-05",
+        "price": 77,
+        "original_price": 219,
+        "is_sale": true,
+        "discount": 65
+      }
+    }
+  },
+  "other_oricom_infrared_in_ear_thermometer": {
+    "product_name": "Oricom Infrared In -Ear Thermometer",
+    "brand": "Other",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/oricom-infrared-in-ear-thermometer",
+    "days": {
+      "5": {
+        "date": "2026-12-05",
+        "price": 59,
+        "original_price": 79,
+        "is_sale": true,
+        "discount": 25
+      }
+    }
   }
 }

@@ -97,6 +97,13 @@
         "original_price": 349,
         "is_sale": true,
         "discount": 43
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 199,
+        "original_price": 349,
+        "is_sale": true,
+        "discount": 43
       }
     }
   },
@@ -271,6 +278,13 @@
         "original_price": 599,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 599,
+        "original_price": 599,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -289,6 +303,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 237,
+        "original_price": 279,
+        "is_sale": true,
+        "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 237,
         "original_price": 279,
         "is_sale": true,
@@ -364,6 +385,13 @@
         "original_price": 499,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 499,
+        "original_price": 499,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -424,6 +452,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 1299,
+        "original_price": 1299,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 1299,
         "original_price": 1299,
         "is_sale": false,
@@ -623,6 +658,13 @@
         "original_price": 79,
         "is_sale": true,
         "discount": 25
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 59,
+        "original_price": 79,
+        "is_sale": true,
+        "discount": 25
       }
     }
   },
@@ -767,6 +809,13 @@
         "original_price": 429.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 429,
+        "original_price": 429.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -839,6 +888,13 @@
         "original_price": 249,
         "is_sale": true,
         "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -918,6 +974,13 @@
         "original_price": 1299,
         "is_sale": true,
         "discount": 8
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 1299,
+        "original_price": 1299,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -989,6 +1052,13 @@
         "original_price": 199.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 199,
+        "original_price": 199.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -1021,6 +1091,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 79,
+        "original_price": 99,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 79,
         "original_price": 99,
         "is_sale": true,
@@ -1089,6 +1166,13 @@
         "original_price": 189.99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 189.99,
+        "original_price": 189.99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -1135,6 +1219,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 149,
+        "original_price": 149,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 149,
         "original_price": 149,
         "is_sale": false,
@@ -1199,6 +1290,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 149.95,
+        "original_price": 149.95,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 149.95,
         "original_price": 149.95,
         "is_sale": false,
@@ -1281,6 +1379,13 @@
         "original_price": 449,
         "is_sale": true,
         "discount": 50
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 224,
+        "original_price": 449,
+        "is_sale": true,
+        "discount": 50
       }
     }
   },
@@ -1341,6 +1446,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 299,
+        "original_price": 299.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 299,
         "original_price": 299.0,
         "is_sale": false,
@@ -1409,6 +1521,13 @@
         "original_price": 249,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -1469,6 +1588,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 449,
+        "original_price": 449.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 449,
         "original_price": 449.0,
         "is_sale": false,
@@ -1537,6 +1663,13 @@
         "original_price": 179.0,
         "is_sale": true,
         "discount": 33
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 120,
+        "original_price": 179.0,
+        "is_sale": true,
+        "discount": 33
       }
     }
   },
@@ -1597,6 +1730,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 120,
+        "original_price": 169.0,
+        "is_sale": true,
+        "discount": 29
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 120,
         "original_price": 169.0,
         "is_sale": true,
@@ -1665,6 +1805,13 @@
         "original_price": 99.95,
         "is_sale": true,
         "discount": 3
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 97,
+        "original_price": 99.95,
+        "is_sale": true,
+        "discount": 3
       }
     }
   },
@@ -1729,6 +1876,13 @@
         "original_price": 299.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 299,
+        "original_price": 299.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -1783,6 +1937,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 79,
+        "original_price": 99,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 79,
         "original_price": 99,
         "is_sale": true,
@@ -1859,6 +2020,13 @@
         "original_price": 269,
         "is_sale": true,
         "discount": 37
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 169,
+        "original_price": 269,
+        "is_sale": true,
+        "discount": 37
       }
     }
   },
@@ -1891,6 +2059,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 429,
+        "original_price": 869,
+        "is_sale": true,
+        "discount": 51
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 429,
         "original_price": 869,
         "is_sale": true,
@@ -1955,6 +2130,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 214,
+        "original_price": 299,
+        "is_sale": true,
+        "discount": 28
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 214,
         "original_price": 299,
         "is_sale": true,
@@ -2030,6 +2212,13 @@
         "original_price": 239,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 239,
+        "original_price": 239,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -2094,6 +2283,13 @@
         "original_price": 549,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 549,
+        "original_price": 549,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -2133,6 +2329,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 249,
         "original_price": 249,
         "is_sale": false,
@@ -2216,6 +2419,13 @@
         "original_price": 149,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 149,
+        "original_price": 149,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -2288,6 +2498,13 @@
         "original_price": 129,
         "is_sale": true,
         "discount": 47
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 69,
+        "original_price": 129,
+        "is_sale": true,
+        "discount": 47
       }
     }
   },
@@ -2352,6 +2569,13 @@
         "original_price": 189.99,
         "is_sale": true,
         "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 161.49,
+        "original_price": 189.99,
+        "is_sale": true,
+        "discount": 15
       }
     }
   },
@@ -2391,6 +2615,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 149,
+        "original_price": 149,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 149,
         "original_price": 149,
         "is_sale": false,
@@ -2469,6 +2700,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 769,
+        "original_price": 849.0,
+        "is_sale": true,
+        "discount": 9
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 769,
         "original_price": 849.0,
         "is_sale": true,
@@ -2651,6 +2889,13 @@
         "original_price": 99.95,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 99.95,
+        "original_price": 99.95,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -2697,6 +2942,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 489,
+        "original_price": 489.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 489,
         "original_price": 489.0,
         "is_sale": false,
@@ -2793,6 +3045,13 @@
         "original_price": 99.95,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 99.95,
+        "original_price": 99.95,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -2853,6 +3112,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 339,
+        "original_price": 339.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 339,
         "original_price": 339.0,
         "is_sale": false,
@@ -2942,6 +3208,13 @@
         "original_price": 489.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 489,
+        "original_price": 489.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -3013,6 +3286,13 @@
         "original_price": 579.0,
         "is_sale": true,
         "discount": 5
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 549,
+        "original_price": 579.0,
+        "is_sale": true,
+        "discount": 5
       }
     }
   },
@@ -3024,6 +3304,13 @@
     "days": {
       "10": {
         "date": "2026-12-10",
+        "price": 299,
+        "original_price": 299.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 299,
         "original_price": 299.0,
         "is_sale": false,
@@ -3106,6 +3393,13 @@
         "original_price": 279,
         "is_sale": true,
         "discount": 18
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 229,
+        "original_price": 279,
+        "is_sale": true,
+        "discount": 18
       }
     }
   },
@@ -3152,6 +3446,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 299,
+        "original_price": 299,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 299,
         "original_price": 299,
         "is_sale": false,
@@ -3281,6 +3582,13 @@
         "original_price": 399,
         "is_sale": true,
         "discount": 50
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 199,
+        "original_price": 399,
+        "is_sale": true,
+        "discount": 50
       }
     }
   },
@@ -3306,6 +3614,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 144.49,
+        "original_price": 169.99,
+        "is_sale": true,
+        "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 144.49,
         "original_price": 169.99,
         "is_sale": true,
@@ -3374,6 +3689,13 @@
         "original_price": 319.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 319,
+        "original_price": 319.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -3438,6 +3760,13 @@
         "original_price": 699,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 699,
+        "original_price": 699,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -3478,6 +3807,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 649,
+        "original_price": 1299,
+        "is_sale": true,
+        "discount": 50
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 649,
         "original_price": 1299,
         "is_sale": true,
@@ -3535,6 +3871,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 46,
+        "original_price": 64,
+        "is_sale": true,
+        "discount": 28
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 46,
         "original_price": 64,
         "is_sale": true,
@@ -3613,6 +3956,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 42,
+        "original_price": 59,
+        "is_sale": true,
+        "discount": 29
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 42,
         "original_price": 59,
         "is_sale": true,
@@ -3788,6 +4138,13 @@
         "original_price": 89,
         "is_sale": true,
         "discount": 25
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 67,
+        "original_price": 89,
+        "is_sale": true,
+        "discount": 25
       }
     }
   },
@@ -3827,6 +4184,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 99,
+        "original_price": 99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 99,
         "original_price": 99,
         "is_sale": false,
@@ -3912,6 +4276,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 249,
         "original_price": 249,
         "is_sale": false,
@@ -4089,6 +4460,13 @@
         "original_price": 229.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 229,
+        "original_price": 229.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -4156,6 +4534,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 449,
+        "original_price": 449,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 449,
         "original_price": 449,
         "is_sale": false,
@@ -4235,6 +4620,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 349,
+        "original_price": 349,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 349,
         "original_price": 349,
         "is_sale": false,
@@ -4411,6 +4803,13 @@
         "original_price": 449.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 449,
+        "original_price": 449.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -4471,6 +4870,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 159,
+        "original_price": 179,
+        "is_sale": true,
+        "discount": 11
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 159,
         "original_price": 179,
         "is_sale": true,
@@ -4539,6 +4945,13 @@
         "original_price": 249.0,
         "is_sale": true,
         "discount": 4
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 238,
+        "original_price": 249.0,
+        "is_sale": true,
+        "discount": 4
       }
     }
   },
@@ -4603,6 +5016,13 @@
         "original_price": 249,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -4663,6 +5083,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 89,
+        "original_price": 99.0,
+        "is_sale": true,
+        "discount": 10
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 89,
         "original_price": 99.0,
         "is_sale": true,
@@ -4738,6 +5165,13 @@
         "original_price": 104,
         "is_sale": true,
         "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 83,
+        "original_price": 104,
+        "is_sale": true,
+        "discount": 20
       }
     }
   },
@@ -4798,6 +5232,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 279,
+        "original_price": 329,
+        "is_sale": true,
+        "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 279,
         "original_price": 329,
         "is_sale": true,
@@ -4869,6 +5310,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 169,
+        "original_price": 169,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 169,
         "original_price": 169,
         "is_sale": false,
@@ -4995,6 +5443,13 @@
         "original_price": 179,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 179,
+        "original_price": 179,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -5048,6 +5503,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 79,
+        "original_price": 79.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 79,
         "original_price": 79.0,
         "is_sale": false,
@@ -5123,6 +5585,13 @@
         "original_price": 599.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 599,
+        "original_price": 599.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -5183,6 +5652,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 99,
+        "original_price": 99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 99,
         "original_price": 99,
         "is_sale": false,
@@ -5254,6 +5730,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 404,
+        "original_price": 404,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 404,
         "original_price": 404,
         "is_sale": false,
@@ -5343,6 +5826,13 @@
         "original_price": 299,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 299,
+        "original_price": 299,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -5417,6 +5907,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 59,
+        "original_price": 59,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 59,
         "original_price": 59,
         "is_sale": false,
@@ -5496,6 +5993,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 649,
+        "original_price": 649,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 649,
         "original_price": 649,
         "is_sale": false,
@@ -5614,6 +6118,13 @@
         "original_price": 199.0,
         "is_sale": true,
         "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 169,
+        "original_price": 199.0,
+        "is_sale": true,
+        "discount": 15
       }
     }
   },
@@ -5674,6 +6185,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 299,
+        "original_price": 299,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 299,
         "original_price": 299,
         "is_sale": false,
@@ -5756,6 +6274,13 @@
         "original_price": 167,
         "is_sale": true,
         "discount": 17
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 139,
+        "original_price": 167,
+        "is_sale": true,
+        "discount": 17
       }
     }
   },
@@ -5809,6 +6334,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 279,
+        "original_price": 279.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 279,
         "original_price": 279.0,
         "is_sale": false,
@@ -5899,6 +6431,13 @@
         "original_price": 399,
         "is_sale": true,
         "discount": 13
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 349,
+        "original_price": 399,
+        "is_sale": true,
+        "discount": 13
       }
     }
   },
@@ -5966,6 +6505,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 189,
+        "original_price": 241,
+        "is_sale": true,
+        "discount": 22
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 189,
         "original_price": 241,
         "is_sale": true,
@@ -6051,6 +6597,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 249,
         "original_price": 249,
         "is_sale": false,
@@ -6169,6 +6722,13 @@
         "original_price": 319.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 319,
+        "original_price": 319.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -6262,6 +6822,13 @@
         "original_price": 999,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 999,
+        "original_price": 999,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -6329,6 +6896,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 769,
+        "original_price": 769,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 769,
         "original_price": 769,
         "is_sale": false,
@@ -6404,6 +6978,13 @@
         "original_price": 189.0,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 189,
+        "original_price": 189.0,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -6457,6 +7038,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 249,
         "original_price": 249,
         "is_sale": false,
@@ -6521,6 +7109,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 1099,
+        "original_price": 1099.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 1099,
         "original_price": 1099.0,
         "is_sale": false,
@@ -6592,6 +7187,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 210,
+        "original_price": 210.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 210,
         "original_price": 210.0,
         "is_sale": false,
@@ -6779,6 +7381,13 @@
         "original_price": 299,
         "is_sale": true,
         "discount": 28
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 214,
+        "original_price": 299,
+        "is_sale": true,
+        "discount": 28
       }
     }
   },
@@ -6839,6 +7448,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 104,
+        "original_price": 139.0,
+        "is_sale": true,
+        "discount": 25
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 104,
         "original_price": 139.0,
         "is_sale": true,
@@ -7084,6 +7700,13 @@
         "original_price": 269,
         "is_sale": true,
         "discount": 38
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 168,
+        "original_price": 269,
+        "is_sale": true,
+        "discount": 38
       }
     }
   },
@@ -7179,6 +7802,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 39,
+        "original_price": 39.0,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 39,
         "original_price": 39.0,
         "is_sale": false,
@@ -7282,6 +7912,13 @@
         "original_price": 79,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 79,
+        "original_price": 79,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -7342,6 +7979,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 69,
+        "original_price": 79.0,
+        "is_sale": true,
+        "discount": 13
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 69,
         "original_price": 79.0,
         "is_sale": true,
@@ -7413,6 +8057,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 49,
+        "original_price": 49,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 49,
         "original_price": 49,
         "is_sale": false,
@@ -7496,6 +8147,13 @@
         "original_price": 89.0,
         "is_sale": true,
         "discount": 22
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 69,
+        "original_price": 89.0,
+        "is_sale": true,
+        "discount": 22
       }
     }
   },
@@ -7556,6 +8214,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 42,
+        "original_price": 42,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 42,
         "original_price": 42,
         "is_sale": false,
@@ -7766,6 +8431,13 @@
         "original_price": 369,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 369,
+        "original_price": 369,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -7910,6 +8582,13 @@
         "original_price": 473,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 473,
+        "original_price": 473,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -7946,6 +8625,13 @@
         "original_price": 1099,
         "is_sale": true,
         "discount": 36
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 698,
+        "original_price": 1099,
+        "is_sale": true,
+        "discount": 36
       }
     }
   },
@@ -7964,6 +8650,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 998,
+        "original_price": 1799,
+        "is_sale": true,
+        "discount": 45
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 998,
         "original_price": 1799,
         "is_sale": true,
@@ -8047,6 +8740,13 @@
         "original_price": 499.99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 499.99,
+        "original_price": 499.99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -8104,6 +8804,13 @@
         "original_price": 89,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 89,
+        "original_price": 89,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -8157,6 +8864,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 899,
+        "original_price": 899,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 899,
         "original_price": 899,
         "is_sale": false,
@@ -8312,6 +9026,13 @@
         "original_price": 119,
         "is_sale": true,
         "discount": 25
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 89,
+        "original_price": 119,
+        "is_sale": true,
+        "discount": 25
       }
     }
   },
@@ -8423,6 +9144,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 19,
+        "original_price": 19,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 19,
         "original_price": 19,
         "is_sale": false,
@@ -8556,6 +9284,13 @@
         "original_price": 199,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 199,
+        "original_price": 199,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -8616,6 +9351,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 289.99,
+        "original_price": 289.99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 289.99,
         "original_price": 289.99,
         "is_sale": false,
@@ -8699,6 +9441,13 @@
         "original_price": 189.99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 189.99,
+        "original_price": 189.99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -8766,6 +9515,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 1299,
+        "original_price": 1299,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 1299,
         "original_price": 1299,
         "is_sale": false,
@@ -8841,6 +9597,13 @@
         "original_price": 649,
         "is_sale": true,
         "discount": 8
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 599,
+        "original_price": 649,
+        "is_sale": true,
+        "discount": 8
       }
     }
   },
@@ -8908,6 +9671,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 249,
         "original_price": 249,
         "is_sale": false,
@@ -8986,6 +9756,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 299,
+        "original_price": 319,
+        "is_sale": true,
+        "discount": 6
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 299,
         "original_price": 319,
         "is_sale": true,
@@ -9076,6 +9853,13 @@
         "original_price": 199,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 199,
+        "original_price": 199,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -9136,6 +9920,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 128,
+        "original_price": 128,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 128,
         "original_price": 128,
         "is_sale": false,
@@ -9204,6 +9995,13 @@
         "original_price": 49,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 49,
+        "original_price": 49,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -9264,6 +10062,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 139,
+        "original_price": 139,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 139,
         "original_price": 139,
         "is_sale": false,
@@ -9354,6 +10159,13 @@
         "original_price": 44,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 44,
+        "original_price": 44,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -9418,6 +10230,13 @@
         "original_price": 99,
         "is_sale": true,
         "discount": 61
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 39,
+        "original_price": 99,
+        "is_sale": true,
+        "discount": 61
       }
     }
   },
@@ -9458,6 +10277,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 749,
+        "original_price": 999,
+        "is_sale": true,
+        "discount": 25
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 749,
         "original_price": 999,
         "is_sale": true,
@@ -9540,6 +10366,13 @@
         "original_price": 199,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 199,
+        "original_price": 199,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -9607,6 +10440,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 629.99,
+        "original_price": 769.99,
+        "is_sale": true,
+        "discount": 18
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 629.99,
         "original_price": 769.99,
         "is_sale": true,
@@ -9689,6 +10529,13 @@
         "original_price": 79,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 79,
+        "original_price": 79,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -9753,6 +10600,13 @@
         "original_price": 84.99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 84.99,
+        "original_price": 84.99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -9806,6 +10660,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 249,
         "original_price": 249,
         "is_sale": false,
@@ -9870,6 +10731,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 379,
+        "original_price": 379,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 379,
         "original_price": 379,
         "is_sale": false,
@@ -9953,6 +10821,13 @@
         "original_price": 39,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 39,
+        "original_price": 39,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -10013,6 +10888,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 49,
+        "original_price": 85,
+        "is_sale": true,
+        "discount": 42
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 49,
         "original_price": 85,
         "is_sale": true,
@@ -10124,6 +11006,13 @@
         "original_price": 189,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 189,
+        "original_price": 189,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -10184,6 +11073,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 439,
+        "original_price": 439,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 439,
         "original_price": 439,
         "is_sale": false,
@@ -10323,6 +11219,13 @@
         "original_price": 495,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 495,
+        "original_price": 495,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -10387,6 +11290,13 @@
         "original_price": 199,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 199,
+        "original_price": 199,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -10447,6 +11357,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 99,
+        "original_price": 99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 99,
         "original_price": 99,
         "is_sale": false,
@@ -10529,6 +11446,13 @@
         "original_price": 449,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 449,
+        "original_price": 449,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -10589,6 +11513,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 250.18,
+        "original_price": 277.98,
+        "is_sale": true,
+        "discount": 10
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 250.18,
         "original_price": 277.98,
         "is_sale": true,
@@ -10671,6 +11602,13 @@
         "original_price": 331.99,
         "is_sale": true,
         "discount": 10
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 298.79,
+        "original_price": 331.99,
+        "is_sale": true,
+        "discount": 10
       }
     }
   },
@@ -10742,6 +11680,13 @@
         "original_price": 104.99,
         "is_sale": true,
         "discount": 10
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 94.49,
+        "original_price": 104.99,
+        "is_sale": true,
+        "discount": 10
       }
     }
   },
@@ -10795,6 +11740,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 19,
+        "original_price": 19,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 19,
         "original_price": 19,
         "is_sale": false,
@@ -10859,6 +11811,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 39,
+        "original_price": 49,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 39,
         "original_price": 49,
         "is_sale": true,
@@ -10934,6 +11893,13 @@
         "original_price": 495,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 495,
+        "original_price": 495,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -11005,6 +11971,13 @@
         "original_price": 39.95,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 39.95,
+        "original_price": 39.95,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -11069,6 +12042,13 @@
         "original_price": 319,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 319,
+        "original_price": 319,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -11129,6 +12109,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 159,
+        "original_price": 179,
+        "is_sale": true,
+        "discount": 11
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 159,
         "original_price": 179,
         "is_sale": true,
@@ -11204,6 +12191,13 @@
         "original_price": 119,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 119,
+        "original_price": 119,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -11264,6 +12258,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 34,
+        "original_price": 34,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 34,
         "original_price": 34,
         "is_sale": false,
@@ -11339,6 +12340,13 @@
         "original_price": 869.99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 869.99,
+        "original_price": 869.99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -11399,6 +12407,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 404.99,
+        "original_price": 449.99,
+        "is_sale": true,
+        "discount": 10
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 404.99,
         "original_price": 449.99,
         "is_sale": true,
@@ -11467,6 +12482,13 @@
         "original_price": 349,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 349,
+        "original_price": 349,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -11478,6 +12500,13 @@
     "days": {
       "10": {
         "date": "2026-12-10",
+        "price": 69,
+        "original_price": 98,
+        "is_sale": true,
+        "discount": 30
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 69,
         "original_price": 98,
         "is_sale": true,
@@ -11542,6 +12571,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 49,
+        "original_price": 49,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 49,
         "original_price": 49,
         "is_sale": false,
@@ -11617,6 +12653,13 @@
         "original_price": 249,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 249,
+        "original_price": 249,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -11677,6 +12720,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 59,
+        "original_price": 59,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 59,
         "original_price": 59,
         "is_sale": false,
@@ -11774,6 +12824,13 @@
         "original_price": 1299,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 1299,
+        "original_price": 1299,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -11820,6 +12877,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 1399.99,
+        "original_price": 1434.99,
+        "is_sale": true,
+        "discount": 2
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 1399.99,
         "original_price": 1434.99,
         "is_sale": true,
@@ -11912,6 +12976,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 29,
+        "original_price": 79,
+        "is_sale": true,
+        "discount": 63
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 29,
         "original_price": 79,
         "is_sale": true,
@@ -12046,6 +13117,13 @@
         "original_price": 579,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 579,
+        "original_price": 579,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -12113,6 +13191,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 104.99,
+        "original_price": 104.99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 104.99,
         "original_price": 104.99,
         "is_sale": false,
@@ -12202,6 +13287,13 @@
         "original_price": 99.95,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 99.95,
+        "original_price": 99.95,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -12266,6 +13358,13 @@
         "original_price": 60.76,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 60.76,
+        "original_price": 60.76,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -12319,6 +13418,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 229,
+        "original_price": 229,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 229,
         "original_price": 229,
         "is_sale": false,
@@ -12387,6 +13493,13 @@
         "original_price": 289.99,
         "is_sale": true,
         "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 246.49,
+        "original_price": 289.99,
+        "is_sale": true,
+        "discount": 15
       }
     }
   },
@@ -12447,6 +13560,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 49,
+        "original_price": 49,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 49,
         "original_price": 49,
         "is_sale": false,
@@ -12530,6 +13650,13 @@
         "original_price": 349,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 349,
+        "original_price": 349,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -12597,6 +13724,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 99,
+        "original_price": 99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 99,
         "original_price": 99,
         "is_sale": false,
@@ -12680,6 +13814,13 @@
         "original_price": 169,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 169,
+        "original_price": 169,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -12733,6 +13874,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 1899,
+        "original_price": 1899,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 1899,
         "original_price": 1899,
         "is_sale": false,
@@ -12808,6 +13956,13 @@
         "original_price": 249.99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 249.99,
+        "original_price": 249.99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -12865,6 +14020,13 @@
         "original_price": 64,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 64,
+        "original_price": 64,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -12918,6 +14080,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 999,
+        "original_price": 999,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 999,
         "original_price": 999,
         "is_sale": false,
@@ -12993,6 +14162,13 @@
         "original_price": 289.99,
         "is_sale": true,
         "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 246.49,
+        "original_price": 289.99,
+        "is_sale": true,
+        "discount": 15
       }
     }
   },
@@ -13064,6 +14240,13 @@
         "original_price": 220,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 220,
+        "original_price": 220,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -13117,6 +14300,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 278,
+        "original_price": 349,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 278,
         "original_price": 349,
         "is_sale": true,
@@ -13192,6 +14382,13 @@
         "original_price": 98,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 98,
+        "original_price": 98,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -13263,6 +14460,13 @@
         "original_price": 150,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 150,
+        "original_price": 150,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -13330,6 +14534,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 150,
+        "original_price": 150,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 150,
         "original_price": 150,
         "is_sale": false,
@@ -13435,6 +14646,13 @@
         "original_price": 129,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 129,
+        "original_price": 129,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -13513,6 +14731,13 @@
         "original_price": 299,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 299,
+        "original_price": 299,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -13559,6 +14784,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 169.99,
+        "original_price": 199.99,
+        "is_sale": true,
+        "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 169.99,
         "original_price": 199.99,
         "is_sale": true,
@@ -13623,6 +14855,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 99,
+        "original_price": 99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 99,
         "original_price": 99,
         "is_sale": false,
@@ -13698,6 +14937,13 @@
         "original_price": 529.99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 529.99,
+        "original_price": 529.99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -13762,6 +15008,13 @@
         "original_price": 979.99,
         "is_sale": true,
         "discount": 6
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 917.99,
+        "original_price": 979.99,
+        "is_sale": true,
+        "discount": 6
       }
     }
   },
@@ -13819,6 +15072,13 @@
         "original_price": 399,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 399,
+        "original_price": 399,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -13872,6 +15132,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 399,
+        "original_price": 399,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 399,
         "original_price": 399,
         "is_sale": false,
@@ -13940,6 +15207,13 @@
         "original_price": 289,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 289,
+        "original_price": 289,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -14004,6 +15278,13 @@
         "original_price": 299,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 299,
+        "original_price": 299,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -14057,6 +15338,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 299,
+        "original_price": 299,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 299,
         "original_price": 299,
         "is_sale": false,
@@ -14121,6 +15409,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 81.95,
+        "original_price": 81.95,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 81.95,
         "original_price": 81.95,
         "is_sale": false,
@@ -14268,6 +15563,13 @@
         "original_price": 99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 99,
+        "original_price": 99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -14328,6 +15630,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 189.99,
+        "original_price": 189.99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 189.99,
         "original_price": 189.99,
         "is_sale": false,
@@ -14396,6 +15705,13 @@
         "original_price": 62.95,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 62.95,
+        "original_price": 62.95,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -14414,6 +15730,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 149,
+        "original_price": 279,
+        "is_sale": true,
+        "discount": 47
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 149,
         "original_price": 279,
         "is_sale": true,
@@ -14503,6 +15826,13 @@
         "original_price": 34,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 34,
+        "original_price": 34,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -14567,6 +15897,13 @@
         "original_price": 24,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 24,
+        "original_price": 24,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -14624,6 +15961,13 @@
         "original_price": 359,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 359,
+        "original_price": 359,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -14642,6 +15986,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 129,
+        "original_price": 159,
+        "is_sale": true,
+        "discount": 19
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 129,
         "original_price": 159,
         "is_sale": true,
@@ -14693,6 +16044,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 349,
+        "original_price": 449,
+        "is_sale": true,
+        "discount": 22
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 349,
         "original_price": 449,
         "is_sale": true,
@@ -14761,6 +16119,13 @@
         "original_price": 209,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 209,
+        "original_price": 209,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -14821,6 +16186,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 799,
+        "original_price": 999,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 799,
         "original_price": 999,
         "is_sale": true,
@@ -14889,6 +16261,13 @@
         "original_price": 229,
         "is_sale": true,
         "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 184,
+        "original_price": 229,
+        "is_sale": true,
+        "discount": 20
       }
     }
   },
@@ -14949,6 +16328,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 519,
+        "original_price": 649,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 519,
         "original_price": 649,
         "is_sale": true,
@@ -15017,6 +16403,13 @@
         "original_price": 119,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 119,
+        "original_price": 119,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -15077,6 +16470,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 499,
+        "original_price": 499,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 499,
         "original_price": 499,
         "is_sale": false,
@@ -15152,6 +16552,13 @@
         "original_price": 359,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 359,
+        "original_price": 359,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -15216,6 +16623,13 @@
         "original_price": 149,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 149,
+        "original_price": 149,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -15273,6 +16687,13 @@
         "original_price": 1199,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 1199,
+        "original_price": 1199,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -15319,6 +16740,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 229.49,
+        "original_price": 269.99,
+        "is_sale": true,
+        "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 229.49,
         "original_price": 269.99,
         "is_sale": true,
@@ -15387,6 +16815,13 @@
         "original_price": 159.99,
         "is_sale": true,
         "discount": 15
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 135.99,
+        "original_price": 159.99,
+        "is_sale": true,
+        "discount": 15
       }
     }
   },
@@ -15440,6 +16875,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 1549.99,
+        "original_price": 1549.99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 1549.99,
         "original_price": 1549.99,
         "is_sale": false,
@@ -15504,6 +16946,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 199.95,
+        "original_price": 199.95,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 199.95,
         "original_price": 199.95,
         "is_sale": false,
@@ -15579,6 +17028,13 @@
         "original_price": 1299,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 1299,
+        "original_price": 1299,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -15597,6 +17053,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 229,
+        "original_price": 288,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 229,
         "original_price": 288,
         "is_sale": true,
@@ -15665,6 +17128,13 @@
         "original_price": 549,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 549,
+        "original_price": 549,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -15729,6 +17199,13 @@
         "original_price": 1999,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 1999,
+        "original_price": 1999,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -15747,6 +17224,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 2639,
+        "original_price": 3299,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 2639,
         "original_price": 3299,
         "is_sale": true,
@@ -15804,6 +17288,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 1759,
+        "original_price": 2199,
+        "is_sale": true,
+        "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 1759,
         "original_price": 2199,
         "is_sale": true,
@@ -15879,6 +17370,13 @@
         "original_price": 399,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 399,
+        "original_price": 399,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -15946,6 +17444,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 95,
+        "original_price": 379,
+        "is_sale": true,
+        "discount": 75
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 95,
         "original_price": 379,
         "is_sale": true,
@@ -16029,6 +17534,13 @@
         "original_price": 179,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 179,
+        "original_price": 179,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -16089,6 +17601,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 79,
+        "original_price": 79,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 79,
         "original_price": 79,
         "is_sale": false,
@@ -16157,6 +17676,13 @@
         "original_price": 1699,
         "is_sale": true,
         "discount": 24
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 1299,
+        "original_price": 1699,
+        "is_sale": true,
+        "discount": 24
       }
     }
   },
@@ -16221,6 +17747,13 @@
         "original_price": 999,
         "is_sale": true,
         "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 799,
+        "original_price": 999,
+        "is_sale": true,
+        "discount": 20
       }
     }
   },
@@ -16253,6 +17786,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 137,
+        "original_price": 199,
+        "is_sale": true,
+        "discount": 31
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 137,
         "original_price": 199,
         "is_sale": true,
@@ -16321,6 +17861,13 @@
         "original_price": 799,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 799,
+        "original_price": 799,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -16381,6 +17928,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 169,
+        "original_price": 169,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 169,
         "original_price": 169,
         "is_sale": false,
@@ -16464,6 +18018,13 @@
         "original_price": 799,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 799,
+        "original_price": 799,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -16524,6 +18085,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 1219.49,
+        "original_price": 1354.99,
+        "is_sale": true,
+        "discount": 10
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 1219.49,
         "original_price": 1354.99,
         "is_sale": true,
@@ -16592,6 +18160,13 @@
         "original_price": 159,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 159,
+        "original_price": 159,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -16656,6 +18231,13 @@
         "original_price": 269,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 269,
+        "original_price": 269,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -16716,6 +18298,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 159,
+        "original_price": 159,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 159,
         "original_price": 159,
         "is_sale": false,
@@ -16841,6 +18430,13 @@
         "original_price": 1199,
         "is_sale": true,
         "discount": 20
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 959,
+        "original_price": 1199,
+        "is_sale": true,
+        "discount": 20
       }
     }
   },
@@ -16859,6 +18455,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 99,
+        "original_price": 149,
+        "is_sale": true,
+        "discount": 34
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 99,
         "original_price": 149,
         "is_sale": true,
@@ -16927,6 +18530,13 @@
         "original_price": 169,
         "is_sale": true,
         "discount": 41
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 99,
+        "original_price": 169,
+        "is_sale": true,
+        "discount": 41
       }
     }
   },
@@ -16987,6 +18597,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 449,
+        "original_price": 449,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 449,
         "original_price": 449,
         "is_sale": false,
@@ -17123,6 +18740,13 @@
         "original_price": 179,
         "is_sale": true,
         "discount": 75
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 45,
+        "original_price": 179,
+        "is_sale": true,
+        "discount": 75
       }
     }
   },
@@ -17183,6 +18807,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 399,
+        "original_price": 399,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 399,
         "original_price": 399,
         "is_sale": false,
@@ -17311,6 +18942,13 @@
         "original_price": 399,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 399,
+        "original_price": 399,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -17419,6 +19057,13 @@
         "original_price": 599,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 599,
+        "original_price": 599,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -17483,6 +19128,13 @@
         "original_price": 29,
         "is_sale": true,
         "discount": 17
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 24,
+        "original_price": 29,
+        "is_sale": true,
+        "discount": 17
       }
     }
   },
@@ -17543,6 +19195,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 240,
+        "original_price": 269,
+        "is_sale": true,
+        "discount": 11
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 240,
         "original_price": 269,
         "is_sale": true,
@@ -17626,6 +19285,13 @@
         "original_price": 849,
         "is_sale": true,
         "discount": 8
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 785,
+        "original_price": 849,
+        "is_sale": true,
+        "discount": 8
       }
     }
   },
@@ -17686,6 +19352,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 291,
+        "original_price": 583,
+        "is_sale": true,
+        "discount": 50
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 291,
         "original_price": 583,
         "is_sale": true,
@@ -17754,6 +19427,13 @@
         "original_price": 528,
         "is_sale": true,
         "discount": 50
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 263,
+        "original_price": 528,
+        "is_sale": true,
+        "discount": 50
       }
     }
   },
@@ -17818,6 +19498,13 @@
         "original_price": 439,
         "is_sale": true,
         "discount": 50
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 219,
+        "original_price": 439,
+        "is_sale": true,
+        "discount": 50
       }
     }
   },
@@ -17878,6 +19565,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 279,
+        "original_price": 279,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 279,
         "original_price": 279,
         "is_sale": false,
@@ -17975,6 +19669,13 @@
         "original_price": 29,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 29,
+        "original_price": 29,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -18039,6 +19740,13 @@
         "original_price": 199.99,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 199.99,
+        "original_price": 199.99,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -18092,6 +19800,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 44,
+        "original_price": 44,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 44,
         "original_price": 44,
         "is_sale": false,
@@ -18153,6 +19868,13 @@
         "original_price": 499,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 499,
+        "original_price": 499,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -18206,6 +19928,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 48.99,
+        "original_price": 48.99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 48.99,
         "original_price": 48.99,
         "is_sale": false,
@@ -18267,6 +19996,13 @@
         "original_price": 62.9,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 62.9,
+        "original_price": 62.9,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -18324,6 +20060,13 @@
         "original_price": 529,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 529,
+        "original_price": 529,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -18377,6 +20120,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 48.99,
+        "original_price": 48.99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 48.99,
         "original_price": 48.99,
         "is_sale": false,
@@ -18495,6 +20245,13 @@
         "original_price": 51.9,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 51.9,
+        "original_price": 51.9,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -18548,6 +20305,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 49.9,
+        "original_price": 49.9,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 49.9,
         "original_price": 49.9,
         "is_sale": false,
@@ -18609,6 +20373,13 @@
         "original_price": 64.9,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 64.9,
+        "original_price": 64.9,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -18662,6 +20433,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 149.95,
+        "original_price": 149.95,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 149.95,
         "original_price": 149.95,
         "is_sale": false,
@@ -18723,6 +20501,13 @@
         "original_price": 29,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 29,
+        "original_price": 29,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -18780,6 +20565,13 @@
         "original_price": 329,
         "is_sale": true,
         "discount": 9
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 299,
+        "original_price": 329,
+        "is_sale": true,
+        "discount": 9
       }
     }
   },
@@ -18826,6 +20618,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 42,
+        "original_price": 119,
+        "is_sale": true,
+        "discount": 65
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 42,
         "original_price": 119,
         "is_sale": true,
@@ -18930,6 +20729,13 @@
         "original_price": 219,
         "is_sale": true,
         "discount": 65
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 77,
+        "original_price": 219,
+        "is_sale": true,
+        "discount": 65
       }
     }
   },
@@ -18980,6 +20786,13 @@
         "original_price": 439,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 439,
+        "original_price": 439,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -19019,6 +20832,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 429,
+        "original_price": 429,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 429,
         "original_price": 429,
         "is_sale": false,
@@ -19066,6 +20886,13 @@
         "original_price": 119,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 119,
+        "original_price": 119,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -19105,6 +20932,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 49,
+        "original_price": 49,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 49,
         "original_price": 49,
         "is_sale": false,
@@ -19152,6 +20986,13 @@
         "original_price": 219,
         "is_sale": true,
         "discount": 65
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 77,
+        "original_price": 219,
+        "is_sale": true,
+        "discount": 65
       }
     }
   },
@@ -19195,6 +21036,13 @@
         "original_price": 79,
         "is_sale": true,
         "discount": 25
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 59,
+        "original_price": 79,
+        "is_sale": true,
+        "discount": 25
       }
     }
   },
@@ -19231,6 +21079,13 @@
         "original_price": 463,
         "is_sale": true,
         "discount": 51
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 229,
+        "original_price": 463,
+        "is_sale": true,
+        "discount": 51
       }
     }
   },
@@ -19256,6 +21111,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 99,
+        "original_price": 99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 99,
         "original_price": 99,
         "is_sale": false,
@@ -19289,6 +21151,13 @@
         "original_price": 109,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 109,
+        "original_price": 109,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -19318,6 +21187,13 @@
         "original_price": 369,
         "is_sale": true,
         "discount": 50
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 184,
+        "original_price": 369,
+        "is_sale": true,
+        "discount": 50
       }
     }
   },
@@ -19336,6 +21212,13 @@
       },
       "10": {
         "date": "2026-12-10",
+        "price": 59,
+        "original_price": 59,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 59,
         "original_price": 59,
         "is_sale": false,
@@ -19362,6 +21245,13 @@
         "original_price": 22,
         "is_sale": false,
         "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 22,
+        "original_price": 22,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -19373,6 +21263,13 @@
     "days": {
       "10": {
         "date": "2026-12-10",
+        "price": 422.99,
+        "original_price": 422.99,
+        "is_sale": false,
+        "discount": 0
+      },
+      "11": {
+        "date": "2026-12-11",
         "price": 422.99,
         "original_price": 422.99,
         "is_sale": false,
@@ -19392,6 +21289,43 @@
         "original_price": 79,
         "is_sale": true,
         "discount": 19
+      },
+      "11": {
+        "date": "2026-12-11",
+        "price": 64,
+        "original_price": 79,
+        "is_sale": true,
+        "discount": 19
+      }
+    }
+  },
+  "swann_swann_elitex™_6k_12mp_nvr_security_system_with_4_dome_camera": {
+    "product_name": "Swann EliteX™ 6K/12MP NVR Security System with 4 Dome Cameras",
+    "brand": "Swann",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/swann-elitex-6k-12mp-nvr-security-system-with-4-dome-cameras",
+    "days": {
+      "11": {
+        "date": "2026-12-11",
+        "price": 999,
+        "original_price": 999,
+        "is_sale": false,
+        "discount": 0
+      }
+    }
+  },
+  "other_onyx_boox_go_10_3_gen_2_lumi_ereader_300ppi_e_ink_with_front": {
+    "product_name": "Onyx Boox Go 10.3 (Gen 2) LUMI eReader - 300PPI E-Ink with Front Light",
+    "brand": "Other",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/onyx-boox-go-10-3-gen-2-lumi-ereader-300ppi-e-ink-with-front-light",
+    "days": {
+      "11": {
+        "date": "2026-12-11",
+        "price": 729,
+        "original_price": 729,
+        "is_sale": false,
+        "discount": 0
       }
     }
   }

@@ -1,98 +1,98 @@
 ======================================================================
 🤖 每日价格自动刷新（HTTP requests 版）
-⏰ 运行时间: 2026-12-13 07:09:18
+⏰ 运行时间: 2026-12-14 07:14:48
 ======================================================================
-📋 加载固定产品列表: 645 个产品
+📋 加载固定产品列表: 647 个产品
 
 📊 产品列表统计:
-  总计: 645 款
+  总计: 647 款
 
 📂 品类分布:
   Baby: 75 款
-  Security Camera: 412 款
+  Security Camera: 414 款
   Smart Lock: 96 款
   Video Doorbell: 62 款
 
 🏷️  主要品牌:
-  Other: 223 款
+  Other: 224 款
   eufy: 122 款
-  Ring: 80 款
+  Ring: 81 款
   TP-Link: 66 款
   Swann: 56 款
   Arlo: 26 款
   Momcozy: 16 款
   Yale: 15 款
 
-💰 抓取价格 (645 款)...
-  进度: 1/645 | 成功:0 失败:0 成功率:0%
-  进度: 10/645 | 成功:2 失败:7 成功率:22%
-  进度: 20/645 | 成功:8 失败:11 成功率:42%
-  进度: 30/645 | 成功:13 失败:16 成功率:45%
-  进度: 40/645 | 成功:19 失败:20 成功率:49%
-  进度: 50/645 | 成功:25 失败:24 成功率:51%
-  进度: 60/645 | 成功:33 失败:26 成功率:56%
-  进度: 70/645 | 成功:41 失败:28 成功率:59%
-  进度: 80/645 | 成功:47 失败:32 成功率:59%
-  进度: 90/645 | 成功:52 失败:37 成功率:58%
-  进度: 100/645 | 成功:56 失败:43 成功率:57%
-  进度: 110/645 | 成功:61 失败:48 成功率:56%
-  进度: 120/645 | 成功:65 失败:54 成功率:55%
-  进度: 130/645 | 成功:71 失败:58 成功率:55%
-  进度: 140/645 | 成功:80 失败:59 成功率:58%
-  进度: 150/645 | 成功:83 失败:66 成功率:56%
-  进度: 160/645 | 成功:86 失败:73 成功率:54%
-  进度: 170/645 | 成功:91 失败:78 成功率:54%
-  进度: 180/645 | 成功:98 失败:81 成功率:55%
-  进度: 190/645 | 成功:107 失败:82 成功率:57%
-  进度: 200/645 | 成功:112 失败:87 成功率:56%
-  进度: 210/645 | 成功:118 失败:91 成功率:56%
-  进度: 220/645 | 成功:125 失败:94 成功率:57%
-  进度: 230/645 | 成功:128 失败:101 成功率:56%
-  进度: 240/645 | 成功:135 失败:104 成功率:56%
-  进度: 250/645 | 成功:136 失败:113 成功率:55%
-  进度: 260/645 | 成功:139 失败:120 成功率:54%
-  进度: 270/645 | 成功:141 失败:128 成功率:52%
-  进度: 280/645 | 成功:141 失败:138 成功率:51%
-  进度: 290/645 | 成功:143 失败:146 成功率:49%
-  进度: 300/645 | 成功:148 失败:151 成功率:49%
-  进度: 310/645 | 成功:150 失败:159 成功率:49%
-  进度: 320/645 | 成功:153 失败:166 成功率:48%
-  进度: 330/645 | 成功:158 失败:171 成功率:48%
-  进度: 340/645 | 成功:168 失败:171 成功率:50%
-  进度: 350/645 | 成功:174 失败:175 成功率:50%
-  进度: 360/645 | 成功:183 失败:176 成功率:51%
-  进度: 370/645 | 成功:191 失败:178 成功率:52%
-  进度: 380/645 | 成功:196 失败:183 成功率:52%
-  进度: 390/645 | 成功:201 失败:188 成功率:52%
-  进度: 400/645 | 成功:208 失败:191 成功率:52%
-  进度: 410/645 | 成功:214 失败:195 成功率:52%
-  进度: 420/645 | 成功:220 失败:199 成功率:53%
-  进度: 430/645 | 成功:227 失败:202 成功率:53%
-  进度: 440/645 | 成功:233 失败:206 成功率:53%
-  进度: 450/645 | 成功:238 失败:211 成功率:53%
-  进度: 460/645 | 成功:244 失败:215 成功率:53%
-  进度: 470/645 | 成功:250 失败:219 成功率:53%
-  进度: 480/645 | 成功:257 失败:222 成功率:54%
-  进度: 490/645 | 成功:264 失败:225 成功率:54%
-  进度: 500/645 | 成功:273 失败:226 成功率:55%
-  进度: 510/645 | 成功:282 失败:227 成功率:55%
-  进度: 520/645 | 成功:290 失败:229 成功率:56%
-  进度: 530/645 | 成功:297 失败:232 成功率:56%
-  进度: 540/645 | 成功:306 失败:233 成功率:57%
-  进度: 550/645 | 成功:314 失败:235 成功率:57%
-  进度: 560/645 | 成功:324 失败:235 成功率:58%
-  进度: 570/645 | 成功:333 失败:236 成功率:59%
-  进度: 580/645 | 成功:343 失败:236 成功率:59%
-  进度: 590/645 | 成功:353 失败:236 成功率:60%
-  进度: 600/645 | 成功:361 失败:238 成功率:60%
-  进度: 610/645 | 成功:371 失败:238 成功率:61%
-  进度: 620/645 | 成功:380 失败:239 成功率:61%
-  进度: 630/645 | 成功:389 失败:240 成功率:62%
-  进度: 640/645 | 成功:398 失败:241 成功率:62%
+💰 抓取价格 (647 款)...
+  进度: 1/647 | 成功:0 失败:0 成功率:0%
+  进度: 10/647 | 成功:2 失败:7 成功率:22%
+  进度: 20/647 | 成功:8 失败:11 成功率:42%
+  进度: 30/647 | 成功:13 失败:16 成功率:45%
+  进度: 40/647 | 成功:19 失败:20 成功率:49%
+  进度: 50/647 | 成功:25 失败:24 成功率:51%
+  进度: 60/647 | 成功:33 失败:26 成功率:56%
+  进度: 70/647 | 成功:41 失败:28 成功率:59%
+  进度: 80/647 | 成功:47 失败:32 成功率:59%
+  进度: 90/647 | 成功:52 失败:37 成功率:58%
+  进度: 100/647 | 成功:56 失败:43 成功率:57%
+  进度: 110/647 | 成功:61 失败:48 成功率:56%
+  进度: 120/647 | 成功:65 失败:54 成功率:55%
+  进度: 130/647 | 成功:71 失败:58 成功率:55%
+  进度: 140/647 | 成功:80 失败:59 成功率:58%
+  进度: 150/647 | 成功:83 失败:66 成功率:56%
+  进度: 160/647 | 成功:86 失败:73 成功率:54%
+  进度: 170/647 | 成功:91 失败:78 成功率:54%
+  进度: 180/647 | 成功:98 失败:81 成功率:55%
+  进度: 190/647 | 成功:107 失败:82 成功率:57%
+  进度: 200/647 | 成功:112 失败:87 成功率:56%
+  进度: 210/647 | 成功:118 失败:91 成功率:56%
+  进度: 220/647 | 成功:125 失败:94 成功率:57%
+  进度: 230/647 | 成功:128 失败:101 成功率:56%
+  进度: 240/647 | 成功:135 失败:104 成功率:56%
+  进度: 250/647 | 成功:136 失败:113 成功率:55%
+  进度: 260/647 | 成功:139 失败:120 成功率:54%
+  进度: 270/647 | 成功:141 失败:128 成功率:52%
+  进度: 280/647 | 成功:141 失败:138 成功率:51%
+  进度: 290/647 | 成功:143 失败:146 成功率:49%
+  进度: 300/647 | 成功:148 失败:151 成功率:49%
+  进度: 310/647 | 成功:150 失败:159 成功率:49%
+  进度: 320/647 | 成功:153 失败:166 成功率:48%
+  进度: 330/647 | 成功:158 失败:171 成功率:48%
+  进度: 340/647 | 成功:168 失败:171 成功率:50%
+  进度: 350/647 | 成功:174 失败:175 成功率:50%
+  进度: 360/647 | 成功:183 失败:176 成功率:51%
+  进度: 370/647 | 成功:192 失败:177 成功率:52%
+  进度: 380/647 | 成功:197 失败:182 成功率:52%
+  进度: 390/647 | 成功:202 失败:187 成功率:52%
+  进度: 400/647 | 成功:209 失败:190 成功率:52%
+  进度: 410/647 | 成功:215 失败:194 成功率:53%
+  进度: 420/647 | 成功:221 失败:198 成功率:53%
+  进度: 430/647 | 成功:228 失败:201 成功率:53%
+  进度: 440/647 | 成功:234 失败:205 成功率:53%
+  进度: 450/647 | 成功:239 失败:210 成功率:53%
+  进度: 460/647 | 成功:245 失败:214 成功率:53%
+  进度: 470/647 | 成功:251 失败:218 成功率:54%
+  进度: 480/647 | 成功:258 失败:221 成功率:54%
+  进度: 490/647 | 成功:265 失败:224 成功率:54%
+  进度: 500/647 | 成功:274 失败:225 成功率:55%
+  进度: 510/647 | 成功:283 失败:226 成功率:56%
+  进度: 520/647 | 成功:291 失败:228 成功率:56%
+  进度: 530/647 | 成功:298 失败:231 成功率:56%
+  进度: 540/647 | 成功:307 失败:232 成功率:57%
+  进度: 550/647 | 成功:315 失败:234 成功率:57%
+  进度: 560/647 | 成功:325 失败:234 成功率:58%
+  进度: 570/647 | 成功:334 失败:235 成功率:59%
+  进度: 580/647 | 成功:344 失败:235 成功率:59%
+  进度: 590/647 | 成功:354 失败:235 成功率:60%
+  进度: 600/647 | 成功:362 失败:237 成功率:60%
+  进度: 610/647 | 成功:372 失败:237 成功率:61%
+  进度: 620/647 | 成功:381 失败:238 成功率:62%
+  进度: 630/647 | 成功:390 失败:239 成功率:62%
+  进度: 640/647 | 成功:399 失败:240 成功率:62%
 
 📊 更新历史数据和检测促销...
 ✅ 加载历史数据: 635 个产品
-✅ 加载促销记录: 186 活跃, 1592 历史
+✅ 加载促销记录: 186 活跃, 1593 历史
   ⚠️  异常价格跳过: eufy S3 Pro Security Camera Kit (4 Pack) $1999 (近期中位价 $1347)
   ⚠️  异常价格跳过: eufy E42 Security Camera Kit (4 Pack) $1599 (近期中位价 $1175)
   ⚠️  异常价格跳过: eufy SoloCam S340 Security Camera $449 (近期中位价 $329)
@@ -110,9 +110,13 @@
   ⚠️  异常价格跳过: Google Nest Gen3 Wired Indoor Camera $189 (近期中位价 $97)
   ⚠️  异常价格跳过: TP-Link Tapo 4K Pan & Tilt AI Home Secur $149 (近期中位价 $108)
   ⚠️  异常价格跳过: Swann MaxTrak 4K AI Auto Tracking Long R $399 (近期中位价 $299)
+  ⚠️  异常价格跳过: Aqara Smart Video Doorbell G4 with Chime $99 (近期中位价 $199)
+  🔥 新促销: Aqara Smart Video Doorbell G4 with Chime (Black) (50.3% OFF)
   ⚠️  异常价格跳过: Laser Smart Full HD Video Doorbell (Whit $49 (近期中位价 $149.95)
   ⚠️  异常价格跳过: eufy Security Wi-Fi Smart Lock $124 (近期中位价 $199)
-  ⚠️  异常价格跳过: Aqara Smart Door Lock D100 $849 (近期中位价 $599)
+  ⚠️  异常价格跳过: Aqara U100 with M100 Smart Lock Hub Kit $299 (近期中位价 $449)
+  🔥 新促销: Aqara U100 with M100 Smart Lock Hub Kit (33.4% OFF)
+  🔥 新促销: Aqara Smart Door Lock D100 (29.4% OFF)
   ⚠️  异常价格跳过: eufy Security eufyCam 3 4K (Add-on Camer $279 (近期中位价 $429)
   ⚠️  异常价格跳过: TP-LINK Tapo 2K Pan & Tilt Wi-Fi Securit $109 (近期中位价 $79)
   ⚠️  异常价格跳过: Swann MaxRanger V2 Security Camera Kit ( $1699 (近期中位价 $999)
@@ -130,35 +134,58 @@
   ⚠️  异常价格跳过: TP-Link Tapo 2K 3MP Smart Wire-Free Secu $219 (近期中位价 $165)
   ⚠️  异常价格跳过: Swann Xtreem4K WirelessCamera with Solar $269 (近期中位价 $179)
   ⚠️  异常价格跳过: Swann EVO 2K Pan and Tilt Indoor WiFi Ca $69 (近期中位价 $49)
-  ⚠️  异常价格跳过: eufy E20 2K Baby Monitor $349 (近期中位价 $229)
-  ⚠️  异常价格跳过: eufy E21 4K Baby Monitor $449 (近期中位价 $299)
-  ⚠️  异常价格跳过: eufy S1 Pro Wearable Breast Pump $579 (近期中位价 $398)
+  🔥 新促销: eufy E20 2K Baby Monitor (20.1% OFF)
+  🔥 新促销: eufy E21 4K Baby Monitor (15.6% OFF)
+  ⚠️  异常价格跳过: eufy Baby Wi-Fi 2K Baby Monitor $160 (近期中位价 $229)
+  🔥 新促销: eufy Baby Wi-Fi 2K Baby Monitor (30.1% OFF)
+  🔥 新促销: eufy S1 Wearable Breast Pump (20.0% OFF)
+  🔥 新促销: eufy S1 Pro Wearable Breast Pump (20.0% OFF)
+  🔥 新促销: Eufy E20 Wearable Breast Pump (20.1% OFF)
   ⚠️  异常价格跳过: Arlo Essential Pan & Tilt 2K Outdoor Sec $59 (近期中位价 $119)
   ⚠️  异常价格跳过: TP-Link Tapo 2K Solar-Powered Pan/Tilt S $199 (近期中位价 $129)
   ⚠️  异常价格跳过: Swann 4K AdvancedX Series NVR Security S $999 (近期中位价 $729)
+  🔥 新促销: VTech RM9751 Smart Wi-Fi HD Baby Camera (16.9% OFF)
+  🔥 新促销: Vtech BM5250N 5" Full Colour Video & Audio Baby Monitor (11.8% OFF)
   ⚠️  异常价格跳过: Owlet Dream Sock Baby Monitor (Mint) $499 (近期中位价 $349)
   ⚠️  异常价格跳过: Owlet Dream Sock Baby Monitor (Bedtime B $499 (近期中位价 $349)
-  ⚠️  异常价格跳过: Nanit Pro Baby Monitor with Floor Stand $799 (近期中位价 $455)
+  ⚠️  异常价格跳过: Philips Avent Manual Breast Pump $55 (近期中位价 $79)
+  🔥 新促销: Philips Avent Manual Breast Pump (30.4% OFF)
+  ⚠️  异常价格跳过: Philips Avent Hands-Free Double Electric $419 (近期中位价 $599)
+  🔥 新促销: Philips Avent Hands-Free Double Electric Breast Pump (30.1% OFF)
+  ⚠️  异常价格跳过: Nanit Pro Baby Monitor with Floor Stand $599 (近期中位价 $455)
+  🔥 新促销: Nanit Pro Baby Monitor with Floor Stand (25.0% OFF)
   ⚠️  异常价格跳过: Owlet Dream Sock Baby Monitor (Dusty Ros $499 (近期中位价 $349)
   ⚠️  异常价格跳过: TP-Link Tapo C460 4K Solar-Powered Secur $159 (近期中位价 $279)
   ⚠️  异常价格跳过: Momcozy KleanPal Pro Baby Bottle Washer $549 (近期中位价 $396)
+  ⚠️  异常价格跳过: Philips Avent Single Electric Breast Pum $195 (近期中位价 $279)
+  🔥 新促销: Philips Avent Single Electric Breast Pump (30.1% OFF)
   ⚠️  异常价格跳过: Swann EVO 2K Solar Outdoor Security Came $349 (近期中位价 $199)
+  🔥 新促销: eufy C10 2K Baby Monitor (8.0% OFF)
   ⚠️  异常价格跳过: Swann Evo Wireless Video Doorbell (Black $79 (近期中位价 $40)
   ⚠️  异常价格跳过: Swann Elite 6K/12 MP NVR Security Camera $1299 (近期中位价 $948)
   ⚠️  异常价格跳过: Swann MaxRanger4K Pro Security System Ca $1099 (近期中位价 $1599)
+  ⚠️  异常价格跳过: Philips Avent Connected Baby Monitor $132 (近期中位价 $189)
+  🔥 新促销: Philips Avent Connected Baby Monitor (30.2% OFF)
   ⚠️  异常价格跳过: Arlo Pro 6 2K Outdoor Security Camera $199 (近期中位价 $149)
   ⚠️  异常价格跳过: Ring Outdoor Security Camera Plus 2K Bat $169 (近期中位价 $479)
   ⚠️  异常价格跳过: Swann MaxRanger4K Mini Long-Range Wirele $999 (近期中位价 $679)
   ⚠️  异常价格跳过: Swann MaxTrak 4K AI Auto Tracking Long R $799 (近期中位价 $1499)
   ⚠️  异常价格跳过: Tapo 2K Solar-Powered Dual-Lens Pan/Tilt $399 (近期中位价 $249)
-  ⚠️  异常价格跳过: VTech BM3650N 3.5" Video Monitor $129 (近期中位价 $99)
-  ⚠️  异常价格跳过: Nanit Breathing Wear Band 3-12m [Medium] $25 (近期中位价 $17)
+  🔥 新促销: VTech V-Go In-Car Baby Monitor (12.7% OFF)
+  🔥 新促销: VTech BM2150 Digital Audio Baby Monitor (20.4% OFF)
+  🔥 新促销: VTech BM3650N 3.5" Video Monitor (31.0% OFF)
+  🔥 新促销: Nanit Breathing Wear Band 3-12m [Medium] (32.0% OFF)
   ⚠️  异常价格跳过: VTech RM7764HDV2 7” Smart HD Pan & Tilt  $199 (近期中位价 $389)
+  🔥 新促销: VTech RM7667HQ 7” Smart Pan & Tilt Video Monitor with Remote Access (10.8% OFF)
   ⚠️  异常价格跳过: eufyCam C37 Solo 2K Pan-Tilt-Zoom Securi $249 (近期中位价 $157)
   ⚠️  异常价格跳过: MaxRanger4K Pro Security System Camera K $1349 (近期中位价 $1999)
-  ⚠️  异常价格跳过: eufy Built-in Water Softener for Baby Bo $79 (近期中位价 $59)
-  ⚠️  异常价格跳过: eufy Detergent Tablets for Baby Bottle W $39 (近期中位价 $29)
+  ⚠️  异常价格跳过: VTech BM7800N 7" Pan & Tilt Video Monito $199 (近期中位价 $299)
+  🔥 新促销: VTech BM7800N 7" Pan & Tilt Video Monitor [1 Pack] (33.4% OFF)
+  🔥 新促销: Dream Sight & Dream Sock Duo Baby Monitor (Mint) (25.3% OFF)
+  🔥 新促销: eufy Built-in Water Softener for Baby Bottle Washer (25.3% OFF)
+  🔥 新促销: eufy Detergent Tablets for Baby Bottle Washer (60 Pack) (25.6% OFF)
   ⚠️  异常价格跳过: TP-Link Tapo Smart Wi-Fi Deadbolt Door L $299 (近期中位价 $179)
+  🔥 新促销: VTech V-Care 2 5” Smart Non-Contact Well-Being Baby Monitor with Remote Access (13.2% OFF)
   ⚠️  异常价格跳过: eufyCam C37 2K Pan-Tilt-Zoom Security Sy $699 (近期中位价 $395)
   ⚠️  异常价格跳过: eufy Security HomeBase 3 $449 (近期中位价 $299)
   ⚠️  异常价格跳过: Arlo Smarthub $99 (近期中位价 $74)
@@ -171,12 +198,14 @@
   ⚠️  异常价格跳过: TP-Link Tapo Smart Contact Sensor $29 (近期中位价 $20)
   ⚠️  异常价格跳过: Google TV Streamer 4K $219 (近期中位价 $159)
   ⚠️  异常价格跳过: Garmin Dash Cam Mini 3 $149 (近期中位价 $249)
-  ⚠️  异常价格跳过: eufy Bottle Washer S1 Pro $669 (近期中位价 $499)
+  ⚠️  异常价格跳过: eufy 6-Month Maintenance Kit for eufy Bo $139 (近期中位价 $199)
+  🔥 新促销: eufy 6-Month Maintenance Kit for eufy Bottle Washer (30.2% OFF)
+  🔥 新促销: eufy Bottle Washer S1 Pro (14.9% OFF)
   ⚠️  异常价格跳过: Momcozy Breastmilk Bags (50 Pack) $17 (近期中位价 $13)
-  ⚠️  异常价格跳过: Nanit Sound & Light Machine $219 (近期中位价 $159)
+  🔥 新促销: Nanit Sound & Light Machine (27.4% OFF)
   ⚠️  异常价格跳过: Reolink Outdoor Security Camera 4K PoE I $209.99 (近期中位价 $146.99)
   ⚠️  异常价格跳过: Ring Outdoor Security Camera Plus 2K Plu $45 (近期中位价 $89)
-  ⚠️  异常价格跳过: Philips Avent Digital Bath & Bedroom The $42 (近期中位价 $30)
+  🔥 新促销: Philips Avent Digital Bath & Bedroom Thermometer (28.6% OFF)
   ⚠️  异常价格跳过: Reolink Duo Floodlight PoE 4K Camera $269.99 (近期中位价 $188.99)
   ⚠️  异常价格跳过: Laser FHD Outdoor Pan Tilt Camera Solar  $52 (近期中位价 $79.95)
   ⚠️  异常价格跳过: Ring Spotlight 4K Pro POE Security Camer $399 (近期中位价 $279)
@@ -185,10 +214,11 @@
   ⚠️  异常价格跳过: Your connection needs to be verified bef $49 (近期中位价 $899.0)
   ⚠️  异常价格跳过: Swann MaxRanger4K Entrance Video Doorbel $499 (近期中位价 $249)
   ⚠️  异常价格跳过: Your connection needs to be verified bef $278 (近期中位价 $899.0)
-  ⚠️  异常价格跳过: Your connection needs to be verified bef $233.99 (近期中位价 $899.0)
+  ⚠️  异常价格跳过: Your connection needs to be verified bef $259.99 (近期中位价 $899.0)
   ✅ 促销结束: Your connection needs to be verified before you can proceed (持续 1 天)
   ⚠️  异常价格跳过: Ring Floodlight Camera 2K Wired Security $329 (近期中位价 $199)
   ⚠️  异常价格跳过: Yale Assure Lever Keyed Lock with Yale H $219 (近期中位价 $439)
+  🔥 新促销: VTech BC8611 V-Hush Rocker Sound & Motion Stroller Soother (10.1% OFF)
   ⚠️  异常价格跳过: Reolink Argus 3K Wireless Solar Security $149 (近期中位价 $109)
   ⚠️  跳过错误页面产品: There was a problem loading this website
   ⚠️  异常价格跳过: Connect SmartHome Full HD Video Doorbell $129.95 (近期中位价 $89)
@@ -209,6 +239,8 @@
   ⚠️  异常价格跳过: Blink Outdoor 4 Security Camera (Black)  $45 (近期中位价 $179)
   ⚠️  异常价格跳过: Blink Mini 2K+ Security Camera (White) [ $27 (近期中位价 $89)
   ⚠️  异常价格跳过: EZVIZ CB8 Lite 3K Twin Pack With HP8 Vid $697 (近期中位价 $495)
+  🔥 新促销: eufy Wearable Breast Pump S2 Pro (12.5% OFF)
+  🔥 新促销: eufy Portable Milk Cooler E10 (23.7% OFF)
   ⚠️  异常价格跳过: eufy 2K Video Doorbell C31 (V1) $299 (近期中位价 $223)
   ⚠️  异常价格跳过: Reolink PoE Security Camera Outdoor Syst $249.99 (近期中位价 $174.99)
   ⚠️  异常价格跳过: eufy AI Expertsecure System E11 $999 (近期中位价 $1549)
@@ -224,19 +256,22 @@
   ⚠️  异常价格跳过: Ring Floodlight Camera 4K Pro Security C $429 (近期中位价 $329)
   ⚠️  异常价格跳过: Ring Spotlight Camera 2K Plug-In Securit $279 (近期中位价 $169)
   ⚠️  异常价格跳过: TP-Link Tapo Mini Smart Plug (2 Pack) $42 (近期中位价 $29)
+  🔥 新促销: Aqara 2K Pan/Tilt Indoor Camera E1 (25.2% OFF)
   ⚠️  异常价格跳过: Reolink 5MP PoE IP Outdoor Security Came $174.24 (近期中位价 $104.99)
-✅ 历史数据已保存: 635 个产品
+  新产品: Reolink CX820 4K 8MP Dome PoE Camera with ColorX Night Vision -2 Pack
+  新产品: Ring Outdoor Camera 2K (2nd Gen) Plug-In (White)
+✅ 历史数据已保存: 637 个产品
 ✅ 促销记录已保存
-  历史记录: 635 个产品
-  促销中: 94 款
+  历史记录: 637 个产品
+  促销中: 130 款
 
 ======================================================================
 ✅ 完成！
-  成功: 404/645 (63%)
-  失败: 241 款
+  成功: 407/647 (63%)
+  失败: 240 款
   数据已保存到: price_results_latest.json
 ======================================================================
 
 📅 生成促销日历...
 ✅ 日历数据已保存到: promotion_calendar.json
-  生成了 635 个产品的日历
+  生成了 637 个产品的日历

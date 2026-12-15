@@ -1,17 +1,5 @@
 [
   {
-    "timestamp": "2026-11-13T23:20:27.539243",
-    "total_products": 572,
-    "success_count": 392,
-    "fail_count": 180,
-    "success_rate": 69,
-    "cameras": 353,
-    "doorbells": 55,
-    "locks": 89,
-    "baby": 75,
-    "eufy_count": 113
-  },
-  {
     "timestamp": "2026-11-14T22:08:40.569661",
     "total_products": 573,
     "success_count": 391,
@@ -358,5 +346,17 @@
     "locks": 96,
     "baby": 75,
     "eufy_count": 122
+  },
+  {
+    "timestamp": "2026-12-15T13:58:02.150906",
+    "total_products": 648,
+    "success_count": 401,
+    "fail_count": 247,
+    "success_rate": 62,
+    "cameras": 415,
+    "doorbells": 62,
+    "locks": 96,
+    "baby": 75,
+    "eufy_count": 123
   }
 ]

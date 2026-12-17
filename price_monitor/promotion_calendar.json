@@ -35,10 +35,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 1499,
+        "price": 1445,
         "original_price": 1999,
         "is_sale": true,
-        "discount": 25
+        "discount": 28
       }
     }
   },
@@ -78,10 +78,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 1279,
+        "price": 1185,
         "original_price": 1599,
         "is_sale": true,
-        "discount": 20
+        "discount": 26
       }
     }
   },
@@ -186,10 +186,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 225,
+        "price": 215,
         "original_price": 299,
         "is_sale": true,
-        "discount": 25
+        "discount": 28
       }
     }
   },
@@ -244,10 +244,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 799,
+        "price": 775,
         "original_price": 999,
         "is_sale": true,
-        "discount": 20
+        "discount": 22
       }
     }
   },
@@ -266,10 +266,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 1999,
+        "price": 1895,
         "original_price": 2499,
         "is_sale": true,
-        "discount": 20
+        "discount": 24
       }
     }
   },
@@ -386,10 +386,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 509,
+        "price": 495,
         "original_price": 599,
         "is_sale": true,
-        "discount": 15
+        "discount": 17
       }
     }
   },
@@ -727,10 +727,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 349,
+        "price": 335,
         "original_price": 449,
         "is_sale": true,
-        "discount": 22
+        "discount": 25
       }
     }
   },
@@ -1177,10 +1177,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 119,
+        "price": 99,
         "original_price": 149,
         "is_sale": true,
-        "discount": 20
+        "discount": 34
       }
     }
   },
@@ -1390,10 +1390,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 1299,
+        "price": 1195,
         "original_price": 1299,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 8
       }
     }
   },
@@ -3597,10 +3597,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 84,
+        "price": 75,
         "original_price": 109,
         "is_sale": true,
-        "discount": 23
+        "discount": 31
       }
     }
   },
@@ -4164,10 +4164,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 195,
+        "price": 149,
         "original_price": 279,
         "is_sale": true,
-        "discount": 30
+        "discount": 47
       }
     }
   },
@@ -4225,6 +4225,13 @@
         "original_price": 299,
         "is_sale": true,
         "discount": 33
+      },
+      "17": {
+        "date": "2026-12-17",
+        "price": 195,
+        "original_price": 299,
+        "is_sale": true,
+        "discount": 35
       }
     }
   },
@@ -5430,6 +5437,13 @@
         "original_price": 399,
         "is_sale": true,
         "discount": 50
+      },
+      "17": {
+        "date": "2026-12-17",
+        "price": 195,
+        "original_price": 399,
+        "is_sale": true,
+        "discount": 51
       }
     }
   },
@@ -6280,6 +6294,13 @@
         "original_price": 89,
         "is_sale": true,
         "discount": 25
+      },
+      "17": {
+        "date": "2026-12-17",
+        "price": 58,
+        "original_price": 89,
+        "is_sale": true,
+        "discount": 35
       }
     }
   },
@@ -6502,10 +6523,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 249,
+        "price": 198,
         "original_price": 249,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 20
       }
     }
   },
@@ -6578,6 +6599,13 @@
         "original_price": 69,
         "is_sale": true,
         "discount": 29
+      },
+      "17": {
+        "date": "2026-12-17",
+        "price": 47,
+        "original_price": 69,
+        "is_sale": true,
+        "discount": 32
       }
     }
   },
@@ -7128,10 +7156,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 139,
+        "price": 135,
         "original_price": 199,
         "is_sale": true,
-        "discount": 30
+        "discount": 32
       }
     }
   },
@@ -13482,10 +13510,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 219,
+        "price": 199,
         "original_price": 299,
         "is_sale": true,
-        "discount": 27
+        "discount": 33
       }
     }
   },
@@ -13518,10 +13546,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 64,
+        "price": 59,
         "original_price": 79,
         "is_sale": true,
-        "discount": 19
+        "discount": 25
       }
     }
   },
@@ -13624,10 +13652,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 19,
+        "price": 16,
         "original_price": 19,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 16
       }
     }
   },
@@ -13693,6 +13721,13 @@
         "original_price": 34,
         "is_sale": true,
         "discount": 18
+      },
+      "17": {
+        "date": "2026-12-17",
+        "price": 25,
+        "original_price": 34,
+        "is_sale": true,
+        "discount": 26
       }
     }
   },
@@ -16165,10 +16200,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 39,
+        "price": 29,
         "original_price": 39,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 26
       }
     }
   },
@@ -17571,10 +17606,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 19,
+        "price": 16,
         "original_price": 19,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 16
       }
     }
   },
@@ -23242,10 +23277,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 81.95,
+        "price": 74.85,
         "original_price": 81.95,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 9
       }
     }
   },
@@ -23667,10 +23702,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 62.95,
+        "price": 58.85,
         "original_price": 62.95,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 7
       }
     }
   },
@@ -26092,10 +26127,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 1599,
+        "price": 1485,
         "original_price": 1999,
         "is_sale": true,
-        "discount": 20
+        "discount": 26
       }
     }
   },
@@ -29853,6 +29888,13 @@
         "original_price": 42,
         "is_sale": true,
         "discount": 19
+      },
+      "17": {
+        "date": "2026-12-17",
+        "price": 29,
+        "original_price": 42,
+        "is_sale": true,
+        "discount": 31
       }
     }
   },
@@ -31277,10 +31319,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 29,
+        "price": 25,
         "original_price": 29,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 14
       }
     }
   },
@@ -32595,10 +32637,10 @@
       },
       "17": {
         "date": "2026-12-17",
-        "price": 22,
+        "price": 18,
         "original_price": 22,
-        "is_sale": false,
-        "discount": 0
+        "is_sale": true,
+        "discount": 18
       }
     }
   },
@@ -32957,6 +32999,21 @@
         "original_price": 1149,
         "is_sale": false,
         "discount": 0
+      }
+    }
+  },
+  "other_reolink_omvi_2i_ultra_dual_lens_pan_tilt_security_camera": {
+    "product_name": "ReoLink OMVI 2i Ultra Dual Lens Pan & Tilt Security Camera",
+    "brand": "Other",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/reolink-omvi-2i-ultra-dual-lens-pan-tilt-security-camera",
+    "days": {
+      "17": {
+        "date": "2026-12-17",
+        "price": 319,
+        "original_price": 429,
+        "is_sale": true,
+        "discount": 26
       }
     }
   }

@@ -1014,10 +1014,10 @@
       },
       "22": {
         "date": "2026-12-22",
-        "price": 335,
+        "price": 295,
         "original_price": 449,
         "is_sale": true,
-        "discount": 25
+        "discount": 34
       }
     }
   },
@@ -7187,10 +7187,10 @@
       },
       "22": {
         "date": "2026-12-22",
-        "price": 297,
+        "price": 245,
         "original_price": 349,
         "is_sale": true,
-        "discount": 15
+        "discount": 30
       }
     }
   },
@@ -26287,7 +26287,15 @@
     "brand": "Other",
     "category": "Video Doorbell",
     "url": "https://www.jbhifi.com.au/products/switchbot-video-doorbell",
-    "days": {}
+    "days": {
+      "22": {
+        "date": "2026-12-22",
+        "price": 239.99,
+        "original_price": 299.99,
+        "is_sale": true,
+        "discount": 20
+      }
+    }
   },
   "other_ubiquiti_unifi_5mp_compact_poe_video_doorbell_lite_white_uvc": {
     "product_name": "Ubiquiti UniFi 5MP Compact PoE Video Doorbell Lite - White (UVC-DOORBELL-LITE-W)",
@@ -39309,6 +39317,13 @@
         "original_price": 439,
         "is_sale": false,
         "discount": 0
+      },
+      "22": {
+        "date": "2026-12-22",
+        "price": 439,
+        "original_price": 439,
+        "is_sale": false,
+        "discount": 0
       }
     }
   },
@@ -41054,6 +41069,51 @@
         "original_price": 399,
         "is_sale": true,
         "discount": 38
+      }
+    }
+  },
+  "ring_ring_spotlight_camera_4k_pro_security_camera_plug_in_white": {
+    "product_name": "Ring Spotlight Camera 4K Pro Security Camera Plug-In (White)",
+    "brand": "Ring",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/ring-spotlight-camera-4k-pro-security-camera-plug-in-white",
+    "days": {
+      "22": {
+        "date": "2026-12-22",
+        "price": 279,
+        "original_price": 399,
+        "is_sale": true,
+        "discount": 30
+      }
+    }
+  },
+  "other_thorbolt_mk1_smart_fingerprint_doorknob_black": {
+    "product_name": "Thorbolt MK1 Smart Fingerprint Doorknob (Black)",
+    "brand": "Other",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/thorbolt-mk1-smart-fingerprint-doorknob-black",
+    "days": {
+      "22": {
+        "date": "2026-12-22",
+        "price": 199.99,
+        "original_price": 199.99,
+        "is_sale": false,
+        "discount": 0
+      }
+    }
+  },
+  "eufy_eufy_homevac_h11_pure_handheld_vacuum": {
+    "product_name": "eufy HomeVac H11 Pure Handheld Vacuum",
+    "brand": "eufy",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/eufy-homevac-h11-pure-handheld-vacuum",
+    "days": {
+      "22": {
+        "date": "2026-12-22",
+        "price": 74,
+        "original_price": 89,
+        "is_sale": true,
+        "discount": 17
       }
     }
   }

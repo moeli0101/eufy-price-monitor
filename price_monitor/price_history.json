@@ -37655,10 +37655,10 @@
       },
       {
         "date": "2026-12-22",
-        "price": 335,
+        "price": 295,
         "original_price": 449,
         "is_on_sale": true,
-        "discount_percentage": 25,
+        "discount_percentage": 34,
         "status": "success"
       }
     ]
@@ -174467,10 +174467,10 @@
       },
       {
         "date": "2026-12-22",
-        "price": 297,
+        "price": 245,
         "original_price": 349,
         "is_on_sale": true,
-        "discount_percentage": 15,
+        "discount_percentage": 30,
         "status": "success"
       }
     ]
@@ -441582,6 +441582,14 @@
         "is_on_sale": false,
         "discount_percentage": 0,
         "status": "success"
+      },
+      {
+        "date": "2026-12-22",
+        "price": 239.99,
+        "original_price": 299.99,
+        "is_on_sale": true,
+        "discount_percentage": 20,
+        "status": "success"
       }
     ]
   },
@@ -473033,6 +473041,14 @@
         "is_on_sale": false,
         "discount_percentage": 0,
         "status": "success"
+      },
+      {
+        "date": "2026-12-22",
+        "price": 439,
+        "original_price": 439,
+        "is_on_sale": false,
+        "discount_percentage": 0,
+        "status": "success"
       }
     ]
   },
@@ -475023,6 +475039,57 @@
         "original_price": 399,
         "is_on_sale": true,
         "discount_percentage": 38,
+        "status": "success"
+      }
+    ]
+  },
+  "ring_ring_spotlight_camera_4k_pro_security_camera_plug_in_white": {
+    "product_name": "Ring Spotlight Camera 4K Pro Security Camera Plug-In (White)",
+    "brand": "Ring",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/ring-spotlight-camera-4k-pro-security-camera-plug-in-white",
+    "channel": "JB Hi-Fi",
+    "price_history": [
+      {
+        "date": "2026-12-22",
+        "price": 279,
+        "original_price": 399,
+        "is_on_sale": true,
+        "discount_percentage": 30,
+        "status": "success"
+      }
+    ]
+  },
+  "other_thorbolt_mk1_smart_fingerprint_doorknob_black": {
+    "product_name": "Thorbolt MK1 Smart Fingerprint Doorknob (Black)",
+    "brand": "Other",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/thorbolt-mk1-smart-fingerprint-doorknob-black",
+    "channel": "JB Hi-Fi",
+    "price_history": [
+      {
+        "date": "2026-12-22",
+        "price": 199.99,
+        "original_price": 199.99,
+        "is_on_sale": false,
+        "discount_percentage": 0,
+        "status": "success"
+      }
+    ]
+  },
+  "eufy_eufy_homevac_h11_pure_handheld_vacuum": {
+    "product_name": "eufy HomeVac H11 Pure Handheld Vacuum",
+    "brand": "eufy",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/eufy-homevac-h11-pure-handheld-vacuum",
+    "channel": "JB Hi-Fi",
+    "price_history": [
+      {
+        "date": "2026-12-22",
+        "price": 74,
+        "original_price": 89,
+        "is_on_sale": true,
+        "discount_percentage": 17,
         "status": "success"
       }
     ]

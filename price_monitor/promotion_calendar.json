@@ -15120,6 +15120,13 @@
         "original_price": 349,
         "is_sale": true,
         "discount": 43
+      },
+      "29": {
+        "date": "2026-12-29",
+        "price": 199,
+        "original_price": 349,
+        "is_sale": true,
+        "discount": 43
       }
     }
   },
@@ -21017,6 +21024,13 @@
         "original_price": 39,
         "is_sale": true,
         "discount": 44
+      },
+      "29": {
+        "date": "2026-12-29",
+        "price": 25,
+        "original_price": 39,
+        "is_sale": true,
+        "discount": 36
       }
     }
   },
@@ -52635,6 +52649,21 @@
         "date": "2026-12-29",
         "price": 959.96,
         "original_price": 959.96,
+        "is_sale": false,
+        "discount": 0
+      }
+    }
+  },
+  "other_reolink_4k_hd_outdoor_poe_ip_secuirty_camera_for_home_rlc_82": {
+    "product_name": "Reolink 4K HD Outdoor POE IP Secuirty Camera for Home RLC-820A",
+    "brand": "Other",
+    "category": "Security Camera",
+    "url": "https://www.jbhifi.com.au/products/reolink-4k-hd-outdoor-poe-ip-secuirty-camera-for-home-rlc-820a",
+    "days": {
+      "29": {
+        "date": "2026-12-29",
+        "price": 104.99,
+        "original_price": 104.99,
         "is_sale": false,
         "discount": 0
       }
